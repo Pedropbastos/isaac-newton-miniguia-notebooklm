@@ -15,3 +15,13 @@ Este projeto tem como objetivo apresentar as práticas, metodologias e ensinamen
 
 O repositório está organizado em seções destinadas à curadoria de fontes, documentação de prompts, registro de dificuldades encontradas durante a pesquisa e elaboração de um miniguia de estudos sobre Isaac Newton.
 
+## Autor
+
+Pedro Bastos
+
+## Ferramentas Utilizadas
+
+- GitHub
+- NotebookLM
+- Inteligência Artificial para apoio à pesquisa
+
